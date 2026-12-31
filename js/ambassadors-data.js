@@ -2,7 +2,7 @@
 // Loaded as a fallback so the portal also works without a web server.
 window.AMBASSADORS_FALLBACK = {
   "_meta": {
-    "syncedAt": "2026-12-31T13:59:11+00:00",
+    "syncedAt": "2026-12-31T23:13:43+00:00",
     "source": "Google Sheets",
     "count": 24,
     "includesContactInfo": true
